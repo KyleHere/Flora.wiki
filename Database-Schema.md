@@ -1,4 +1,3 @@
-Stuff!
 ![schema](https://i.imgur.com/RNLcFc4.png)
 
 ## Users
