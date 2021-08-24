@@ -1,2 +1,2 @@
 Stuff!
-[](https://imgur.com/a/7SQer8U)
+[](https://i.imgur.com/N9BREL4.png)
